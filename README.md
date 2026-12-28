@@ -9,6 +9,23 @@ SWFence keeps selected IPv4 LAN services accessible while blocking other console
 
 **Release:** [v0.4.0](https://github.com/byizmysh/SWFence/releases/tag/v0.4.0) · [Download the install bundle](https://github.com/byizmysh/SWFence/releases/download/v0.4.0/swfence-0.4.0.tar.gz) · [Installation instructions](INSTALL.md)
 
+<p align="center">
+  ☕ <strong>If you like my work, you can buy me a coffee.</strong> Thank you for your support!
+</p>
+
+<p align="center">
+  <img src=".github/support.png" width="740" alt="Donation QR codes for USDT (TRC-20), DOGE, ETH and BTC">
+</p>
+
+<p align="center">
+  <strong>USDT TRC-20:</strong> <code>TXsLnDZqmFHopHpwuuboubTQwfdQDmEyQt</code><br>
+  <strong>DOGE:</strong> <code>D7fGmiXNNKNYi9J3aV3tyAfzk78Dz9zGbd</code><br>
+  <strong>ETH:</strong> <code>0xaFE5B930ED9C233aBaEeFD7F08b5eD95041D6033</code><br>
+  <strong>BTC:</strong> <code>bc1qyrudksxgh7r6va5r26ee9gnpqlemmz06peeq84</code>
+</p>
+
+---
+
 ## What you can do
 
 - Register the console's Wi-Fi MAC and each dock/Ethernet adapter MAC.
